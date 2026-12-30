@@ -1,0 +1,1 @@
+{"image":"mcr.microsoft.com/devcontainers/base:ubuntu","features":{"ghcr.io/devcontainers/features/node:1":{"version":"22"}},"postCreateCommand":"bash setup.sh","postStartCommand":"bash start.sh","forwardPorts":[20128],"portsAttributes":{"20128":{"visibility":"public"}}}
